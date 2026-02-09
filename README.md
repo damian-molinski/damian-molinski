@@ -34,10 +34,3 @@ Building the next-generation **Liquid Democracy** governance platform for the Ca
 * **Governance:** Implementing secure voting protocols and decentralized identity features.
 
 [View Repository ↗](https://github.com/input-output-hk/catalyst-voices)
-
----
-
-### 📊 GitHub Stats
-
-[![Damian's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=damian-molinski&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
-[![Damian's GitHub stats-Light](https://github-readme-stats.vercel.app/api?username=damian-molinski&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only)
