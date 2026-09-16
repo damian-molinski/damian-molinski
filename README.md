@@ -11,15 +11,17 @@ As a Team Lead, I focus on the "human" side of software architecture:
 * **🛡️ Protecting Focus:** I prioritize protecting team velocity by insulating engineers from distractions and ensuring a clearly defined, actionable scope of work.
 * **🤝 Elevating Cooperation:** I foster a culture of radical collaboration and knowledge sharing to eliminate silos between developers and stakeholders.
 * **💎 Code Excellence:** I uphold rigorous code standards through proactive mentorship, automated testing strategies, and detailed code reviews.
+* **🤖 AI:** I keep ownership of the code and make decisions myself while letting **LLMs** speedup workflow. 
 
 ---
 
 ### 🛠 Technical Expertise
 
-* **Core:** Flutter, Dart, Android (Kotlin), iOS (Swift)
+* **Core:** Flutter, Dart, Android (Kotlin), iOS (Swift), Web (Flutter & Jaspr), Backend (Dart)
+* **AI:** Keeping ownership and technical decisions while working with **LLMs** (Claude) supported by custom Sub-Agents, Skills, rules and plugins
 * **Architecture:** Clean Architecture, Domain-Driven Design (DDD), MVVM
 * **State Management:** BLoC (Expert), InheritedModel (Expert), Riverpod, Provider
-* **Testing & QA:** Widget Testing, Integration Testing, Golden Tests, Patrol
+* **Testing & QA:** Widget Testing, Unit Testing, E2E Testing, Integration Testing, Golden Tests, Patrol
 * **DevOps & CI/CD:** GitHub Actions, Bitrise
 
 ---
@@ -27,6 +29,7 @@ As a Team Lead, I focus on the "human" side of software architecture:
 ### 🚀 Featured Work: Catalyst Voices (Project Catalyst)
 **Role:** Team Lead / Senior Flutter Engineer
 **Stack:** Flutter, Dart, Clean Architecture, Web3 (Cardano)
+**Time:** Jul 2024 – Feb 2026
 
 Building the next-generation **Liquid Democracy** governance platform for the Cardano Blockchain.
 * **Architecture:** Driving the migration to a scalable, modular Flutter architecture supporting Web & Mobile.
